@@ -1,0 +1,7 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#1e293b"/>
+  <rect x="50" y="50" width="300" height="200" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <circle cx="200" cy="150" r="40" fill="#7c3aed"/>
+  <path d="M180 140 L190 150 L200 130 L210 150 L220 140 L210 160 L200 170 L190 160 Z" fill="#f59e0b"/>
+  <text x="200" y="220" text-anchor="middle" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="16">CRM Dashboard</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#1e293b"/>
+  <rect x="50" y="50" width="300" height="200" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <rect x="80" y="80" width="60" height="40" fill="#7c3aed" rx="4"/>
+  <rect x="160" y="80" width="60" height="40" fill="#ec4899" rx="4"/>
+  <rect x="240" y="80" width="60" height="40" fill="#06b6d4" rx="4"/>
+  <rect x="80" y="140" width="60" height="40" fill="#f59e0b" rx="4"/>
+  <rect x="160" y="140" width="60" height="40" fill="#10b981" rx="4"/>
+  <rect x="240" y="140" width="60" height="40" fill="#ef4444" rx="4"/>
+  <text x="200" y="220" text-anchor="middle" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="16">Service Icons</text>
+</svg>
